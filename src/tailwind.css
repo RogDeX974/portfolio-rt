@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+
+    .gradient-text {
+        @apply
+        text-8xl p-3 font-extrabold
+        flex flex-col
+        bg-gradient-to-r from-blue-400 to-blue-200 bg-clip-text text-transparent;
+    }
+}

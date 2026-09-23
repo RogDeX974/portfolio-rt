@@ -1,0 +1,35 @@
+
+/* === Header === */
+
+.header {
+  margin: 0;
+  padding: 1.5rem 5%;
+  color: white;
+  background-color: #101010/*lightskyblue*/;
+}
+
+
+
+/* Texte massif */
+
+.big-intro {
+    margin: 0 auto;
+    padding: 3rem 7.5%;
+    text-align: center;
+    background-color: #1e3a8a;
+}
+
+.text-line {
+  display: block;
+  width: fit-content;
+}
+
+/* Première boîte déplacée vers la droite */
+.text-line-one {
+  margin-left: 4rem;
+}
+
+/* Deuxième boîte déplacée vers la gauche */
+.text-line-two {
+  margin-left: 0;
+}
