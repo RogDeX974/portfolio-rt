@@ -2,21 +2,21 @@ import logo from './logo.svg';
 import './App.css';
 import './tailwind.css';
 
-import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import { Outlet } from "react-router";
+import { createBrowserRouter, RouterProvider, Outlet } from "react-router-dom";
 
 
 import Home from './components/pages/Home.jsx';
 import Projects from './components/pages/Projects.jsx';
 import Contact from './components/pages/Contact.jsx';
+import ErrorPage from './components/pages/ErrorPage.jsx';
 
-import Header from './components/layout/Header.jsx';
+import Sidebar from './components/layout/Sidebar.jsx';
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <Layout />,
-    errorElement: <Home />,
+    errorElement: <ErrorPage />,
     children: [
         { index: true, Component: Home },
         { path: "home", Component: Home },
@@ -30,7 +30,7 @@ const router = createBrowserRouter([
 function Layout() {
   return (
     <div className="App tracking-wide">
-      <Header />
+      <Sidebar />
       <Outlet />
     </div>
   );

@@ -1,11 +1,59 @@
 
-/* === Header === */
 
-.header {
-  margin: 0;
-  padding: 1.5rem 5%;
-  color: white;
-  background-color: #101010/*lightskyblue*/;
+
+
+
+
+/* === Sidebar === */
+
+.sidebar-top {
+  background-color: #101010/*lightskyblue*/; color: white;
+  height: 80px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  position: relative;
+  z-index: 10;
+}
+
+.sidebar {
+  background-color: #101010; color: white; opacity: 0.9;
+  width: 250px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  transition: 350ms;
+  z-index: 100;
+}
+.sidebar--open {
+  left: 0;
+}
+.sidebar--closed {
+  left: -100%;
+}
+
+.sidebar-element {
+  margin-left: 2rem;
+  font-size: 2rem;
+  height: 80px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+
+
+
+.nav-icon {
+  margin-left: 2rem;
+    font-size: 2rem;
+    height: 80px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
 }
 
 
@@ -14,9 +62,11 @@
 
 .big-intro {
     margin: 0 auto;
-    padding: 3rem 7.5%;
+    padding: 3rem 2.5%;
     text-align: center;
     background-color: #1e3a8a;
+    display: flex;
+    align-items: center;
 }
 
 .text-line {
