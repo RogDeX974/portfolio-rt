@@ -6,6 +6,11 @@ export const SidebarData = [
         icon: "",
     },
     {
+        title: "Parcours",
+        path: "/parcours",
+        icon: "",
+    },
+    {
         title: "Projets",
         path: "/projets",
         icon: "",

@@ -4,7 +4,7 @@ import '../styles/components.css';
 function Contact() {
     return (
         <div className="contact">
-            <h1>Contact</h1>
+            <h1 className="section-title">Contact</h1>
         </div>
     )
 }

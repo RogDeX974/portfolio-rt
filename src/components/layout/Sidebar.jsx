@@ -17,13 +17,14 @@ function Sidebar() {
     const showSidebar = () => setSidebar(!sidebar);
 
     return(
-        <nav>
+        <>
             <div className='sidebar-top'>
 
                 <div className='nav-icon'>
 
                      <FaIcons.FaBars
                         onClick={showSidebar}
+                        className={`${sidebar ? "hidden" : "block"}`}
                     />
 
                 </div>
@@ -59,7 +60,7 @@ function Sidebar() {
 
                 
             </div>
-        </nav>
+        </>
     );
 }
 export default Sidebar;

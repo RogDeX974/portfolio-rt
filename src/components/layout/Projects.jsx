@@ -1,10 +1,9 @@
 
-import '../styles/components.css';
 
 function Projects() {
     return (
         <div className="projects">
-            <h1>Projects</h1>
+            <h1 className="section-title">Mes projets</h1>
         </div>
     )
 }

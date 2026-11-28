@@ -1,5 +1,5 @@
 
-import '../styles/components.css';
+/* Bandeau d'accueil (Lien vers Accueil dans SidebarDatas.js) */
 
 function BigIntro() {
   return (
@@ -12,7 +12,7 @@ function BigIntro() {
 
       <div className="narrative-content">
         <p className="blue-accentuate-text">
-          Je m'appelle DEXPORT Emmanuel.
+          Je m'appelle <br /><strong>DEXPORT Emmanuel</strong>.
         </p>
 
         <p className="accentuate-text">

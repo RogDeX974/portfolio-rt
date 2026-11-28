@@ -1,12 +1,21 @@
 
-import '../styles/components.css';
+import ArrowDown from '../common/ArrowDown';
 
-import BigIntro from '../common/BigIntro';
+import Sidebar from '../layout/Sidebar';
+import BigIntro from '../layout/BigIntro';
+import History from '../layout/History';
+import Projects from '../layout/Projects';
+import Contact from '../layout/Contact';
 
 function Home({ text }) {
     return (
         <div className="home">
             <BigIntro />
+            <History />
+            <Projects />
+            <Contact />
+
+            {/*<ArrowDown />*/}
         </div>
     )
 }
